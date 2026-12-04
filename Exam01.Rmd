@@ -1,0 +1,20 @@
+---
+title: "exam011"
+author: "Carson Porter"
+date: "2026-10-12"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+penguins = readr::read_csv("https://raw.githubusercontent.com/fmegahed/isa401/main/data/penguin_captures.csv")
+
+d <- read.csv('penguin_captures.csv')
+print(names(d))
+print(table(d$species, useNA='ifany'))
+print(nrow(d))
+```
+
